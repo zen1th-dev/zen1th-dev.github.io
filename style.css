@@ -59,17 +59,15 @@ nav{
     }
 
     section#links{
-        padding: .5em .5em;
+        padding: .5em;
         border-radius: 0px 0px 2px 2px;
-        width: 100%;
-        flex: 1;
         display: flex;
         flex-direction: column;
         align-items: stretch;
         justify-content: stretch;
     
         a{
-            padding: .7em 0em;
+            padding: .7em;
             background-color: var(--button-background);
             color: var(--button-text);
             text-decoration: none;
@@ -78,11 +76,11 @@ nav{
         }
         
         a:first-child{
-            border-radius: 5px 5px 0px 0px;
+            border-radius: 4px 4px 0px 0px;
         }
     
         a:last-child{
-            border-radius: 0px 0px 5px 5px;
+            border-radius: 0px 0px 4px 4px;
         }
     
         a:not(:last-child){
@@ -127,9 +125,6 @@ header{
 
     
 }
-
-
-
 
 section#project-grid{
     width: 100%;
